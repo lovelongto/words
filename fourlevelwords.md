@@ -6222,3 +6222,18 @@ December 1st, 2026
 8. rail 铁轨；铁路；扶手，栏杆；横杆；责骂
 9. candle 蜡烛；烛光
 10. sustain 维持(生命)，使...持续；承受；遭受；支撑
+
+December 2nd, 2026
+
+## day three hundred and ninety-six
+
+1. medicine 药；医学；药物
+2. pride 自豪；傲慢；狮群；使得意；为...自豪
+3. band 乐队；细带；一帮人；波段；带状物；传送带；年龄段；级；戒指；联合；拥戴捆扎；将...分类，把...按能力分班；加彩条
+4. pollute 污染，弄脏；玷污，亵渎；使...堕落
+5. temperature 温度；体温
+6. replace 更换，替换；代替，接替；放回原处
+7. hay 干草
+8. regardless 不管的，不顾的；不顾
+9. liberation 解放，解脱；摆脱；解放运动；摆脱
+10. queen 王后，女王；峰后；出众的女人；皇后
