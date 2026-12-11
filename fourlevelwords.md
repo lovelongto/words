@@ -3390,7 +3390,7 @@ May  26th, 2026
 
 May 27th, 2026
 
-## day two hundread and twenty-seven
+## day two hundred and twenty-seven
 
 1. specially 专门地；特别地
 2. vague 含糊的，模糊的；茫然的；不明确的；犹豫不决的；模糊的；模糊不定的状态
@@ -6357,3 +6357,18 @@ December 10th, 2026
 8. dial 拨号；拨(电话号码)，拨电话给；表盘，钟盘；刻度盘；拨号盘；调节器，控制器
 9. medal 奖牌，勋章；获得奖章
 10. productive 多产的；富有成效的，有收获的
+
+December 11th, 2026
+
+## day three hundred and seventy-five
+
+1. dream 做梦；梦想；梦；愿望，理想；出神；梦一般美妙的人/事物；考虑；想象
+2. serve 服务；为...提供服务；供应；招待；服役；对...有用；供职；度过；给(某人)一个教训，使难堪；(网球、乒乓球等)发球；端上(饭菜)；可用作
+3. yellow 黄色的；胆小的；黄色；黄色球；使...变黄；变黄
+4. afraid 害怕的，畏惧的；恐怕(礼貌的拒绝)口语；担心的
+5. brisk 轻快的；活跃的；寒冷而清新的；干练的；唐突的
+6. sunday 周日；星期天
+7. nation 民族，国家；国民
+8. climb 爬，攀登；晋升；爬升，升起；向上攀缘/斜升；上坡
+9. which 哪个，哪一个，哪一些；这个；那个
+10. separately 分别地，分开地；个别地；单独地
