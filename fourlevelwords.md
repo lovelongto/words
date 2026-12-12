@@ -6372,3 +6372,18 @@ December 11th, 2026
 8. climb 爬，攀登；晋升；爬升，升起；向上攀缘/斜升；上坡
 9. which 哪个，哪一个，哪一些；这个；那个
 10. separately 分别地，分开地；个别地；单独地
+
+December 12th, 2026
+
+## day three hundred and seventy-six
+
+1. glitter 闪闪发光，闪耀；灿烂的光辉，闪光；魅力；亮片
+2. tram 有轨电车；矿车，煤车
+3. pursuit 追逐；追求，寻找；追赶，跟踪
+4. earthquake 地震;大震荡
+5. again 又，再次；此外；另一方面
+6. rainbow 彩虹，虹；五彩缤纷；呈彩虹状
+7. prohibit 禁止；阻止
+8. lick 舔；轻轻触及；打败，超过；舔掉；一点；速度，快速
+9. rope 绳索；一串；绞刑；用绳捆(或扎等)；用绳子系牢
+10. northwest 西北；西北方；向西北；在西北；来自西北的；自西北
