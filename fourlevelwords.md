@@ -6626,3 +6626,18 @@ December 28th, 2026
 8. any 任何的、任一的；一些（疑问/否定句）；代词：任何一个、任何一些；副词：稍微、丝毫（any better）
 9. seven 七；七的；七个；七岁；七点钟；七人一组
 10. once 一次、一回；曾经、从前;一旦、一……就;一次（for once，就这一次）
+
+December 29th, 2026
+
+## day three hundred and ninety-three
+
+1. fix 修理、修好;固定、安装；确定(时间、价格);安排；准备(饭菜);盯住、凝视；操纵(比赛、选举);报复、收拾;阉割(动物);困境、窘境(in a fix);解决办法；定位、方位；<俚>一剂（毒品）
+2. these 这些（this 的复数）;这些的、这些……（指近处复数人或物）
+3. shall 将、会（第一人称表将来）；应、必须（第二、三人称表规定、命令、许诺）；要不要（疑问句征求意见，Shall I…?）
+4. eighteen 十八；十八的；十八个；十八岁；十八点（18:00）
+5. run 跑、奔跑；经营、管理(run a shop);运行、运转；流动(河水);延伸;竞选(run for);变得(run dry);跑步；一段时期(a run of luck);连续(a run of wins)
+6. twin 双胞胎之一；成对物之一;双胞胎的；成对的、双的（twin beds 两张单人床);使结为姐妹城市；生双胞胎
+7. else 其他、另外（常置于疑问词或不定代词后：what else、someone else）；否则（or else）<口>其他的（多见于 else 后置用法）
+8. China 中国（首字母大写，国名）；瓷器、瓷料（小写 china，不可数）
+9. want 想要、希望；需要；缺少、缺乏；<口>应该、最好（you want to be careful）；缺乏、缺少（for want of）；需要、欲望
+10. before 在……之前（时间、位置、顺序）;宁可……也不（before I'd do that）;从前；以前
