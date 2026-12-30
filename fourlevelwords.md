@@ -6581,6 +6581,7 @@ December 25th, 2026
 7. seek 寻找,寻求;探寻;争取；谋求、追求；征求（意见）；试图、设法；自然朝某方向移动
 8. every 每个,每一个的；所有的、全部的；每隔、每一次的；十足的、完全的
 9. its 它的;他的;她的
+10. set 设置;(小心地)放置;确定，决定，规定(限度、指标、标准、界线、条件、价格、金额等)配置，部署确定，决定的发生时间;安装;使开始;使处于某种状态
 
 December 26th, 2026
 
@@ -6641,3 +6642,18 @@ December 29th, 2026
 8. China 中国（首字母大写，国名）；瓷器、瓷料（小写 china，不可数）
 9. want 想要、希望；需要；缺少、缺乏；<口>应该、最好（you want to be careful）；缺乏、缺少（for want of）；需要、欲望
 10. before 在……之前（时间、位置、顺序）;宁可……也不（before I'd do that）;从前；以前
+
+December 30th, 2026
+
+## day three hundred and ninety-four
+
+1. nor 也不、也没有（neither…nor…；not…nor…）;<古>也不（多见于 nor 引导的倒装句）
+2. fan 风扇、扇子；粉丝、爱好者（a football fan）；扇形物;扇（风）；煽动、激起（fan the flames）；<美口>（棒球）三振出局
+3. tenth 第十；第十的；十分之一；第十个；<音>十度音程
+4. bed 床；花坛、苗床；河床、海底（river bed）；基座、底层;安置、使睡；把……栽入苗床；<地质>成层
+5. with 和……一起；带有、具有；用（工具）；随着；由于；对于、关于（be angry with）；尽管（with all his faults）；与……一致
+6. now 现在、此刻；立刻、马上；如今、现今;既然、由于（now that）;现在（the here and now）;现在的、现任的（the now president）
+7. him 他（he 的宾格）；<口>他自己（非正式用法）
+8. she pron.她; (指雌性动物)它 n.女性; 雌性; 雌性动物
+9. news 新闻、消息；新闻报道（the news）；<口>有趣的人或事（be news to sb）;注：不可数名词，作主语时谓语用单数
+10. when 什么时候、何时（疑问；当……时(关系副词);当……的时候；虽然、尽管(when 表让步);既然、考虑到;什么时候(since when);时间、时候(the when and where)
